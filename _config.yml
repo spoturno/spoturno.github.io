@@ -9,10 +9,11 @@ email: tomas.spoturno@fing.edu.uy
 description: >- 
   Just another blog about computer science, programming and other stuff.
 baseurl: "" 
-url: "https://spoturno.uy" 
+url: "https://spoturno.github.io"
 twitter_username: spoturnoo
 github_username:  spoturno
 linkedin_username: spoturno
+timezone: America/Montevideo
 
 # Build settings
 permalink: pretty
@@ -20,22 +21,11 @@ theme: minima
 plugins:
   - jekyll-feed
 
-# Exclude from processing.
-# The following items will not be processed, by default.
-# Any item listed under the `exclude:` key here will be automatically added to
-# the internal "default list".
-#
-# Excluded items can be processed by explicitly listing the directories or
-# their entries' file path in the `include:` list.
-#
-# exclude:
-#   - .sass-cache/
-#   - .jekyll-cache/
-#   - gemfiles/
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules/
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - .jekyll-cache/
+  - .sass-cache/

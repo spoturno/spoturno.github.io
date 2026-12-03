@@ -3,14 +3,13 @@ layout: default
 ---
 
 <div class="home">
-  
-  <ul class="posts">
+
+  <ul class="post-list">
     {% for post in site.posts %}
       <li>
-        <span class="post-date">{{ post.date | date: "%b %-d, %Y" }}</span>
-        <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
-        <br>
-        {{ post.excerpt }}
+        <span class="post-meta">{{ post.date | date: "%b %-d, %Y" }}</span>
+        <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+        <p>{{ post.excerpt }}</p>
       </li>
     {% endfor %}
   </ul>
