@@ -12,6 +12,7 @@ baseurl: ""
 url: "https://spoturno.uy" 
 twitter_username: spoturnoo
 github_username:  spoturno
+linkedin_username: spoturno
 
 # Build settings
 permalink: pretty
