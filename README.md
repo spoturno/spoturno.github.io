@@ -1,4 +1,4 @@
-# https://spoturno.uy
+# https://spoturno.github.io
 This is the source code to my personal website. It's built using [jekyll](https://jekyllrb.com/)
 
 ## Contributing 
