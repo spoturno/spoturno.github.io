@@ -5,7 +5,7 @@
 # in the templates via {{ site.myvariable }}.
 
 title: Tomás Spoturno
-email: tomas.spoturno@fing.edu.uy
+email: spoturnov@gmail.com
 description: >- 
   Just another blog about computer science, programming and other stuff.
 baseurl: "" 
